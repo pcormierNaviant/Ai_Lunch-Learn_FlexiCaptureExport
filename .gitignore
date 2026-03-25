@@ -1,0 +1,8 @@
+.env
+export/
+consume/
+*.user
+bin/
+obj/
+*.suo
+*.csproj.user
